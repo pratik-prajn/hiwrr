@@ -1,0 +1,14 @@
+services:
+  fintech-support:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LOG_PATH: /app/logs/requests.jsonl
+    volumes:
+      - ./logs:/app/logs
+    init: true
+    restart: unless-stopped

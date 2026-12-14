@@ -1,0 +1,4 @@
+{
+  "demo-1001": {"card_last4": "4821", "card_status": "active", "card_type": "debit"},
+  "demo-1002": {"card_last4": "7743", "card_status": "frozen", "card_type": "credit"}
+}

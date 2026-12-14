@@ -1,0 +1,5 @@
+{
+  "TXN-1001": {"status": "pending", "amount": "INR 1250.00", "merchant": "Demo Books", "when": "2026-10-20", "customer_id": "demo-1001", "note": "Simulated pending card payment."},
+  "TXN-1002": {"status": "settled", "amount": "INR 499.00", "merchant": "Demo Groceries", "when": "2026-10-21", "customer_id": "demo-1001", "note": "Simulated completed card payment."},
+  "TXN-2001": {"status": "reversed", "amount": "INR 349.00", "merchant": "Demo Shop", "when": "2026-10-19", "customer_id": "demo-1002", "note": "Simulated reversed card payment."}
+}

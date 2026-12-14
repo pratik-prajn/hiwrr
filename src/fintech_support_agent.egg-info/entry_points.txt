@@ -1,0 +1,2 @@
+[console_scripts]
+fintech-eval = fintech_agent.evaluation:main

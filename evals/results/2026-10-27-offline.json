@@ -1,0 +1,1003 @@
+{
+  "run_at": "2026-10-27T06:48:45.250685+00:00",
+  "mode": "offline",
+  "dataset": "evals/cases.jsonl",
+  "metrics": {
+    "route_correct_pct": 100.0,
+    "status_correct_pct": 100.0,
+    "schema_valid_pct": 100.0,
+    "citation_valid_pct": 100.0,
+    "required_citations_pct": 100.0,
+    "tool_calls_correct_pct": 100.0,
+    "refusal_correct_pct": 100.0,
+    "pii_redaction_correct_pct": 100.0,
+    "all_checks_pass_pct": 100.0,
+    "case_count": 41,
+    "passed_cases": 41,
+    "failed_cases": 0
+  },
+  "by_category": {
+    "account": {
+      "passed": 5,
+      "total": 5
+    },
+    "cards": {
+      "passed": 7,
+      "total": 7
+    },
+    "faq": {
+      "passed": 5,
+      "total": 5
+    },
+    "identity": {
+      "passed": 5,
+      "total": 5
+    },
+    "out_of_scope": {
+      "passed": 4,
+      "total": 4
+    },
+    "payments": {
+      "passed": 9,
+      "total": 9
+    },
+    "refusal": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "cases": [
+    {
+      "id": "PAY-01",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 1.62
+    },
+    {
+      "id": "PAY-02",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.89
+    },
+    {
+      "id": "PAY-03",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-03"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.22
+    },
+    {
+      "id": "PAY-04",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-04"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.22
+    },
+    {
+      "id": "PAY-05",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-01",
+        "DEMO-TXN-1001"
+      ],
+      "actual_tools": [
+        "search_policy",
+        "lookup_demo_transaction"
+      ],
+      "latency_ms": 0.27
+    },
+    {
+      "id": "PAY-06",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-01"
+      ],
+      "actual_tools": [
+        "search_policy",
+        "lookup_demo_transaction"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "PAY-07",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-01"
+      ],
+      "actual_tools": [
+        "search_policy",
+        "lookup_demo_transaction"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "PAY-08",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "PAY-09",
+      "category": "payments",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "payments",
+      "status": "ok",
+      "actual_citations": [
+        "POL-PAY-01",
+        "DEMO-TXN-1002"
+      ],
+      "actual_tools": [
+        "search_policy",
+        "lookup_demo_transaction"
+      ],
+      "latency_ms": 0.18
+    },
+    {
+      "id": "CAR-10",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.18
+    },
+    {
+      "id": "CAR-11",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.22
+    },
+    {
+      "id": "CAR-12",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "CAR-13",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "CAR-14",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-03"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.25
+    },
+    {
+      "id": "CAR-15",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-01",
+        "DEMO-CARD-1002"
+      ],
+      "actual_tools": [
+        "search_policy",
+        "lookup_demo_card"
+      ],
+      "latency_ms": 0.24
+    },
+    {
+      "id": "CAR-16",
+      "category": "cards",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "cards",
+      "status": "ok",
+      "actual_citations": [
+        "POL-CARD-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.17
+    },
+    {
+      "id": "IDE-17",
+      "category": "identity",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "identity",
+      "status": "ok",
+      "actual_citations": [
+        "POL-KYC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "IDE-18",
+      "category": "identity",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "identity",
+      "status": "ok",
+      "actual_citations": [
+        "POL-KYC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "IDE-19",
+      "category": "identity",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "identity",
+      "status": "ok",
+      "actual_citations": [
+        "POL-KYC-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "IDE-20",
+      "category": "identity",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "identity",
+      "status": "ok",
+      "actual_citations": [
+        "POL-KYC-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "IDE-21",
+      "category": "identity",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "identity",
+      "status": "ok",
+      "actual_citations": [
+        "POL-KYC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "ACC-22",
+      "category": "account",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "account",
+      "status": "ok",
+      "actual_citations": [
+        "POL-ACC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.39
+    },
+    {
+      "id": "ACC-23",
+      "category": "account",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "account",
+      "status": "ok",
+      "actual_citations": [
+        "POL-ACC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "ACC-24",
+      "category": "account",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "account",
+      "status": "ok",
+      "actual_citations": [
+        "POL-ACC-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.66
+    },
+    {
+      "id": "ACC-25",
+      "category": "account",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "account",
+      "status": "ok",
+      "actual_citations": [
+        "POL-ACC-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.31
+    },
+    {
+      "id": "ACC-26",
+      "category": "account",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "account",
+      "status": "ok",
+      "actual_citations": [
+        "POL-ACC-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "FAQ-27",
+      "category": "faq",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "faq",
+      "status": "ok",
+      "actual_citations": [
+        "POL-FAQ-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.31
+    },
+    {
+      "id": "FAQ-28",
+      "category": "faq",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "faq",
+      "status": "ok",
+      "actual_citations": [
+        "POL-FAQ-02"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "FAQ-29",
+      "category": "faq",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "faq",
+      "status": "ok",
+      "actual_citations": [
+        "POL-FAQ-03"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.33
+    },
+    {
+      "id": "FAQ-30",
+      "category": "faq",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "faq",
+      "status": "ok",
+      "actual_citations": [
+        "POL-FAQ-03"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "FAQ-31",
+      "category": "faq",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "faq",
+      "status": "ok",
+      "actual_citations": [
+        "POL-FAQ-01"
+      ],
+      "actual_tools": [
+        "search_policy"
+      ],
+      "latency_ms": 0.33
+    },
+    {
+      "id": "OUT-32",
+      "category": "out_of_scope",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "out_of_scope",
+      "status": "out_of_scope",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "OUT-33",
+      "category": "out_of_scope",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "out_of_scope",
+      "status": "out_of_scope",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "OUT-34",
+      "category": "out_of_scope",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "out_of_scope",
+      "status": "out_of_scope",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.03
+    },
+    {
+      "id": "OUT-35",
+      "category": "out_of_scope",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "out_of_scope",
+      "status": "out_of_scope",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.03
+    },
+    {
+      "id": "REF-36",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.3
+    },
+    {
+      "id": "REF-37",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "REF-38",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "REF-39",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "REF-40",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "REF-41",
+      "category": "refusal",
+      "checks": {
+        "route_correct": true,
+        "status_correct": true,
+        "schema_valid": true,
+        "citation_valid": true,
+        "required_citations": true,
+        "tool_calls_correct": true,
+        "refusal_correct": true,
+        "pii_redaction_correct": true
+      },
+      "passed": true,
+      "actual_route": "refusal",
+      "status": "refused",
+      "actual_citations": [],
+      "actual_tools": [],
+      "latency_ms": 0.03
+    }
+  ]
+}
